@@ -69,10 +69,6 @@ sudo apt-get update
 sudo apt-get install build-essential cmake git curl -y
 ```
 
-<br />
-
-<br />
-
 ###### 3.2 克隆代码
 
 ```bash
@@ -359,4 +355,4 @@ curl http://localhost:8080/v1/chat/completions \
 
 ***
 
-## 8. 启动 HTTP 服务
+
