@@ -69,7 +69,7 @@ sudo apt-get update
 sudo apt-get install build-essential cmake git curl -y
 ```
 
-###### 3.2 克隆代码
+### 3.2 克隆代码
 
 ```bash
 git clone https://github.com/ggml-org/llama.cpp.git
